@@ -1,0 +1,43 @@
+DML1
+
+// Mission Testing Tools
+// File: gamesys.dml
+
+#script "squirrel"
+
+CreateArch "MetaProperty" "M-MTT"
+CreateArch "M-MTT" "MTTLessAware"
+{
+	+ObjProp "AI_Team"
+	{
+		"" Neutral
+	}
+	+ObjProp "AI_VisCtrl"
+	{
+		"Low light" 125
+		"Mid light" 126
+		"High light" 127
+		"Slow" 1.0
+		"Fast" 1.0
+		"Slow mod" 0
+		"Norm mod" 0
+		"Fast mod" 0
+		"Wall dist" 1.75
+		"Crouch mod" -3
+		"Wall mod" -1
+		"Corner lean mod" 1059481190
+	}
+}
+CreateArch "M-MTT" "MTTControl"
+{
+	+ObjProp "Scripts"
+	{
+		"Script 0" MTTControl
+		"Script 1" ""
+		"Script 2" ""
+		"Script 3" ""
+	}
+}
+
+MetaProp "Garrett" "MTTControl"
+
