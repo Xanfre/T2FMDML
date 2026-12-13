@@ -3,6 +3,8 @@ T1GFMDML and T2FMDML are definitive collections of Thief 1/Gold and Thief 2 fan 
 
 Contributions are welcome and encouraged.
 
+This project was written, and will continue to be maintained, without the use of LLMs or any form of generative AI for any purpose. When contributing to this repository, please do not use AI in any way, shape, or form.
+
 ## Fingerprinting
 In order for each dbmod to be loaded only for the intended mission or gamesystem, a `FINGERPRINT` block uniquely identifying it is required.
 
